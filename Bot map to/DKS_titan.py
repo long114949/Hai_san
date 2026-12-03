@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""ABYSSAL ACE 1.0 (Python) — bot chiếm lãnh thổ cho bộ luyện tập VMU.
+"""ABYSSAL TITAN 1.0 (Python) — bot chiếm lãnh thổ cho bộ luyện tập VMU.
 
 Chỉ dùng thư viện chuẩn Python 3. Không cần pip install.
 Giao thức: API_URL, GAME_ID, PLAYER_ID, PLAYER_TOKEN.
@@ -21,14 +21,14 @@ ITEM_VALUE = {"saber": 7, "megabomb": 6, "hourglass": 5, "wing": 4, "bomb": 3}
 ITEM_SIZE = {"bomb": 1, "megabomb": 2, "wing": 1, "hourglass": 1, "saber": 2}
 
 # Tham số riêng của hai biến thể bot.
-ITEM_SEARCH_DEPTH = 12
-ITEM_MAX_TRAIL = 60
-ITEM_EQUAL_ETA_ALLOWED = False
-ITEM_SAFETY_MARGIN = 2
-TRAIL_MAX_NORMAL = 60
-TRAIL_MAX_WING = 80
-TRAIL_ENEMY_MARGIN = 2
-AREA_ENEMY_MARGIN = 2
+ITEM_SEARCH_DEPTH = 18
+ITEM_MAX_TRAIL = 80
+ITEM_EQUAL_ETA_ALLOWED = True
+ITEM_SAFETY_MARGIN = 1
+TRAIL_MAX_NORMAL = 85
+TRAIL_MAX_WING = 100
+TRAIL_ENEMY_MARGIN = 1
+AREA_ENEMY_MARGIN = 1
 
 
 def grid_from_owner(state):
@@ -583,7 +583,7 @@ def main():
             time.sleep(0.5)
 
 
-BOT_LABEL = "ABYSSAL ACE 1.0 (Python)"
+BOT_LABEL = "ABYSSAL TITAN 1.0 (Python)"
 
 if __name__ == "__main__":
     main()
